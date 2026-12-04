@@ -1,5 +1,7 @@
 # The Anderson Wire 🛰️
 
+![The Anderson Wire screenshot](.github/screenshot.png)
+
 Your own personal, self-updating, AI-filtered news app. Completely free to run.
 
 It pulls headlines from RSS feeds + (optionally) NewsAPI, sends them to a free
