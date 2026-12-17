@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:42:50.607277+00:00",
+  "generated_at": "2026-12-17T18:44:06.977338+00:00",
   "story_count": 50,
   "stories": [
     {
@@ -21,15 +21,6 @@
       "published": "2026-12-16T12:02:27+00:00"
     },
     {
-      "headline": "CBS Sports Grades NBA Trade Involving Nuggets and Clippers",
-      "summary": "CBS Sports breaks down the recent NBA trade maneuvers, highlighting the Denver Nuggets' all-in pursuit of immediate championship contention. Meanwhile, the Los Angeles Clippers secured a valuable asset in the transaction, sparking debate over both teams' long-term roster strategies.",
-      "category": "NBA",
-      "relevance": 9,
-      "url": "https://www.cbssports.com/nba/news/aaron-gordon-trade-grades-nuggets-clippers-rui-hachimura-derrick-jones-kris-dunn/",
-      "source": "CBS Sports",
-      "published": "2026-12-17T05:25:31+00:00"
-    },
-    {
       "headline": "Revisiting the Christian Themes in A Christmas Carol",
       "summary": "This essay explores the often-overlooked Christian underpinnings within Charles Dickens’s classic holiday story. It argues that the narrative carries a deeper spiritual significance than modern secular interpretations typically acknowledge.",
       "category": "Faith",
@@ -46,6 +37,24 @@
       "url": "https://www.thegospelcoalition.org/podcasts/gospelbound/top-theology-stories-2026/",
       "source": "The Gospel Coalition",
       "published": "2026-12-15T05:02:00+00:00"
+    },
+    {
+      "headline": "MKBHD Tackles Next-Gen 10Gbps Networking Speeds",
+      "summary": "Marques Brownlee investigates the realities of ultra-high-bandwidth 10Gbps connectivity in a new video release. The upload analyzes consumer-grade infrastructure, testing hardware limitations and the everyday practicality of adopting ten-gigabit pipelines. Tech enthusiasts get a breakdown of whether upgrades to extreme home networking speeds offer genuine value.",
+      "category": "YouTube",
+      "relevance": 9,
+      "url": "https://www.youtube.com/shorts/E-LHnS-93Do",
+      "source": "MKBHD",
+      "published": "2026-12-09T19:40:07+00:00"
+    },
+    {
+      "headline": "Amazon CEO Andy Jassy Defends Heavy AI Capex and Autonomous Shopping",
+      "summary": "Amazon Chief Executive Andy Jassy detailed the tech giant's massive capital deployment into artificial intelligence infrastructure, framing the technology as the company's largest market opportunity to date. In an extended interview, Jassy addressed Amazon's deep ties with Anthropic alongside the logistical decisions made during AWS's founding and post-pandemic retail expansions. He also outlined his vision for agentic commerce, debating the impact autonomous software buyers will have on consumers and retail margins.",
+      "category": "Tech/AI",
+      "relevance": 9,
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "source": "Stratechery",
+      "published": "2026-12-17T11:00:00+00:00"
     },
     {
       "headline": "MKBHD Spotlights New Tech and Media Releases",
@@ -75,31 +84,67 @@
       "published": "2026-10-31T21:56:10+00:00"
     },
     {
-      "headline": "House Passes College Sports Act as Texas Tech Loses QB Castellanos",
-      "summary": "Federal lawmakers moved an amended Protect College Sports Act toward Senate approval, bringing new athlete-compensation regulations closer to federal law. Meanwhile, NCAA eligibility shakeups hit both basketball and football, ruling Texas Tech quarterback Thomas Castellanos out ahead of the Red Raiders' playoff matchup against Miami. Elsewhere in sports, Lionel Messi secured an unprecedented third straight MLS MVP award, and Tampa Bay running back Bucky Irving hinted at an abrupt retirement at age 24.",
+      "headline": "Nuggets Ship Aaron Gordon to Clippers in Roster Shakeup",
+      "summary": "Denver has traded forward Aaron Gordon, Zeke Nnaji, a 2031 Cavaliers first-round pick, and a second-rounder to the Los Angeles Clippers. In exchange, the Nuggets acquire Rui Hachimura, Derrick Jones Jr., and Kris Dunn to rework their depth around Nikola Jokic. The move signals a major mid-season pivot for Denver as the front office scrambles to address salary cap pressure and maximize their title window.",
       "category": "NBA",
       "relevance": 9,
-      "url": "https://sports.yahoo.com/college-football/articles/y-sports-am-cfp-teams-131539263.html",
-      "source": "NewsAPI:NBA trade",
-      "published": "2026-12-16T13:15:39Z"
+      "url": "https://www.thirdapron.com/p/aaron-gordon-traded-to-the-clippers",
+      "source": "Third Apron",
+      "published": "2026-12-17T07:06:51+00:00"
     },
     {
-      "headline": "Amazon CEO Andy Jassy Defends Heavy AI Capex and Autonomous Shopping",
-      "summary": "Amazon Chief Executive Andy Jassy detailed the tech giant's massive capital deployment into artificial intelligence infrastructure, framing the technology as the company's largest market opportunity to date. In an extended interview, Jassy addressed Amazon's deep ties with Anthropic alongside the logistical decisions made during AWS's founding and post-pandemic retail expansions. He also outlined his vision for agentic commerce, debating the impact autonomous software buyers will have on consumers and retail margins.",
+      "headline": "Kings Gauge Trade Market for Domantas Sabonis and Zach LaVine",
+      "summary": "Sacramento is exploring major roster changes and has begun fielding trade calls on core contributors Domantas Sabonis and Zach LaVine. The front office appears open to reshuffling its lineup amid shifting competitive priorities in the Western Conference. Potential suitors are evaluating landing spots and asset packages as trade interest builds around both veterans.",
+      "category": "NBA",
+      "relevance": 9,
+      "url": "https://www.cbssports.com/nba/news/kings-landing-spots-best-fits-domantas-sabonis-zach-lavine-more/",
+      "source": "CBS Sports",
+      "published": "2026-12-17T18:06:33+00:00"
+    },
+    {
+      "headline": "Anthropic Pledges $100M to Fund AI-Generated Biology Breakthroughs",
+      "summary": "Anthropic has launched Claude Conjectures, an open catalog featuring hundreds of biological discoveries generated by Claude agents analyzing public genomic data. The findings span novel genetic reading codes, brain-active genes, and potential natural gene-editing tools. To validate the computational leads in physical labs, the company is committing up to $100 million in dedicated research grants.",
       "category": "Tech/AI",
       "relevance": 9,
-      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-      "source": "Stratechery",
-      "published": "2026-12-17T11:00:00+00:00"
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "published": "2026-12-17T17:05:34+00:00"
     },
     {
-      "headline": "MKBHD Tackles Next-Gen 10Gbps Networking Speeds",
-      "summary": "Marques Brownlee investigates the realities of ultra-high-bandwidth 10Gbps connectivity in a new video release. The upload analyzes consumer-grade infrastructure, testing hardware limitations and the everyday practicality of adopting ten-gigabit pipelines. Tech enthusiasts get a breakdown of whether upgrades to extreme home networking speeds offer genuine value.",
+      "headline": "Mistral Drops Open-Weight Flash and Nano Models via Torrent",
+      "summary": "Mistral AI has quietly introduced its Mistral 5 Flash and Nano models, distributing them via torrent links and rolling them into its API without formal fanfare. The Flash model features 422 billion total parameters with 24 billion active, while the Nano variant uses 95 billion total with 7 billion active. Both architectures utilize MXFP4 quantization, and Flash boasts a massive 1-million-token context window alongside tool-use and vision support.",
+      "category": "Tech/AI",
+      "relevance": 9,
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "source": "Hacker News",
+      "published": "2026-12-17T15:36:47.292Z"
+    },
+    {
+      "headline": "Motorola's Hardware Resurgence Faces the Review Desk",
+      "summary": "MKBHD takes a close look at Motorola's latest mobile lineup to evaluate whether the brand has mounted a legitimate comeback. The breakdown assesses build quality, software execution, and competitive pricing against current market leaders. The analysis weighs whether the company's recent releases can truly challenge modern smartphone heavyweights.",
       "category": "YouTube",
       "relevance": 9,
-      "url": "https://www.youtube.com/shorts/E-LHnS-93Do",
+      "url": "https://www.youtube.com/watch?v=m4sSThxGQL4",
       "source": "MKBHD",
-      "published": "2026-12-09T19:40:07+00:00"
+      "published": "2026-12-06T20:48:09+00:00"
+    },
+    {
+      "headline": "Keller Center Announces Incoming Fellows for 2027",
+      "summary": "The Gospel Coalition's Keller Center has named two new fellows slated to begin their appointments in 2027. The cohort will focus on cultural engagement and church leadership initiatives aligned with the organization's broader pastoral mission. The announcement marks the latest expansion of the center's research and ministry fellowship programs.",
+      "category": "Faith",
+      "relevance": 9,
+      "url": "https://www.thegospelcoalition.org/article/new-fellows-2027/",
+      "source": "The Gospel Coalition",
+      "published": "2026-12-17T05:02:00+00:00"
+    },
+    {
+      "headline": "Third-Century Records Challenge Pagan Origins of Christmas",
+      "summary": "A historical deep dive from The Gospel Coalition examines newly highlighted third-century evidence surrounding the origins of Christmas. The analysis interrogates long-standing claims that December 25 was merely adopted from earlier Roman and pagan festivities. Early church writings suggest Christian theological calculations may have played a far more decisive role in setting the date than previously assumed.",
+      "category": "Faith",
+      "relevance": 9,
+      "url": "https://www.thegospelcoalition.org/article/christmas-originally-pagan-evidence/",
+      "source": "The Gospel Coalition",
+      "published": "2026-12-17T05:00:00+00:00"
     },
     {
       "headline": "Basketball Intelligence Newsletter Highlights NBA Trends and Draft Prospects",
@@ -120,6 +165,15 @@
       "published": "2026-12-16T11:01:34+00:00"
     },
     {
+      "headline": "How NCAA Volleyball Rules Limit Fan Chants and Match Noise",
+      "summary": "NCAA regulations for the 2026–2027 volleyball season establish tight boundaries on fan noise, outlawing artificial noisemakers like whistles, air horns, and thundersticks. Host schools are legally on the hook for unruly spectators, risking point deductions if crowds get out of hand. For chants to fit match pacing, spectators must time calls around the strict eight-second serving clock and the naturally fast tempo of three-hit rallies.",
+      "category": "Sports",
+      "relevance": 8,
+      "url": "https://volleyballmag.com/volleyball-chants/?utm_source=rss&utm_medium=rss&utm_campaign=volleyball-chants",
+      "source": "Volleyball Mag",
+      "published": "2026-12-17T13:30:00+00:00"
+    },
+    {
       "headline": "NCAA Volleyball Final Four Preview Set for San Antonio",
       "summary": "The NCAA Women's Volleyball Final Four kicks off at the Alamodome in San Antonio with Louisville facing Penn State and Pitt taking on Wisconsin. Louisville and Penn State meet in a rematch of the 2024 national championship, while the winners advance to Sunday's title match on ABC.",
       "category": "Sports",
@@ -129,22 +183,13 @@
       "published": "2026-12-16T08:08:14+00:00"
     },
     {
-      "headline": "Fantasy Football Week 15: Anthony Richardson Featured While Saquon Barkley Slips",
-      "summary": "Fantasy managers head into Week 15 facing critical roster decisions as Anthony Richardson gains momentum for the playoff stretch. Conversely, star running back Saquon Barkley trends downward in the latest start-or-sit analysis.",
-      "category": "Sports",
+      "headline": "BBC and ITV Carve Up Broadcast Slate for 2027 Women's World Cup",
+      "summary": "British networks BBC and ITV finalized their coverage plan for the 2027 Women's World Cup in Brazil, splitting all tournament broadcasts across their platforms. The BBC secured England's group matches against Colombia and Denmark, five round-of-16 matches, and three quarter-finals, including any potential quarter-final run by the Lionesses. ITV will air England's opener against Morocco on June 25, alongside the host nation's tournament-opening duel against New Zealand.",
+      "category": "World",
       "relevance": 8,
-      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-start-em-sit-em/",
-      "source": "CBS Sports",
-      "published": "2026-12-17T02:30:56+00:00"
-    },
-    {
-      "headline": "Fantasy Football Week 15: Ladd McConkey Eyes Big Upside Following OC Change",
-      "summary": "Ladd McConkey emerges as a strong starting option for Week 15 fantasy lineups. The wide receiver looks to maintain his strong momentum following a recent offensive coordinator change.",
-      "category": "Sports",
-      "relevance": 8,
-      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-start-em-sit-em-wr-in-week-15-ladd-mcconkey-keeps-good-times-rolling-after-oc-change/",
-      "source": "CBS Sports",
-      "published": "2026-12-16T23:04:09+00:00"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Football",
+      "published": "2026-12-17T13:00:10+00:00"
     },
     {
       "headline": "Stratechery Analyzes Skydive and Claude Widgets",
@@ -154,33 +199,6 @@
       "url": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
       "source": "Stratechery",
       "published": "2026-12-16T11:00:00+00:00"
-    },
-    {
-      "headline": "Google DeepMind Launches Gemini Live 1 and Full-Duplex Model",
-      "summary": "Google DeepMind has introduced Gemini Live 1 alongside Gemini Live Duplex 1, a model engineered to see, listen, and speak simultaneously in real time. Led by Slav Petrov and Tara Sainath, the release upgrades Google's underlying low-latency audiovisual engine for large-scale production deployments.",
-      "category": "Tech/AI",
-      "relevance": 8,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Hacker News",
-      "published": "2026-12-16T20:07:25+00:00"
-    },
-    {
-      "headline": "G20 Summit Highlights Deep Rifts Over Ukraine War",
-      "summary": "The G20 summit exposed significant diplomatic tension between President Trump and his Western allies regarding the war in Ukraine. While Trump advocated for a negotiated settlement, UK Prime Minister Andy Burnham and other leaders reiterated that Russia remains the sole aggressor responsible for the conflict.",
-      "category": "World",
-      "relevance": 8,
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-16T01:44:27+00:00"
-    },
-    {
-      "headline": "How Current AI Training Undermines Decades of Problem-Solving Research",
-      "summary": "Decades of research show that the hardest part of problem-solving is actually formulating and finding the right problem to solve, not just executing a solution. However, current artificial intelligence models are built strictly to take well-defined constraints and output answers, directly contradicting established behavioral science.",
-      "category": "Tech/AI",
-      "relevance": 8,
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "source": "Hacker News",
-      "published": "2026-12-16T16:23:17+00:00"
     },
     {
       "headline": "Understanding and Addressing Sports Betting Addictions",
@@ -228,85 +246,76 @@
       "published": "2026-12-15T05:00:00+00:00"
     },
     {
-      "headline": "Steelers Face Looming Quarterback Crossroads for 2027",
-      "summary": "The Pittsburgh Steelers are weighing their long-term signal-caller strategy between developmental passers Drew Allar and Will Howard or punting for an early pick in the 2027 NFL Draft. Front office evaluations remain tricky as the franchise balances current competitiveness against acquiring a franchise quarterback in upcoming drafts. The team's choices will dictate both draft capital management and roster spending over the next two offseasons.",
-      "category": "NFL",
-      "relevance": 8,
-      "url": "https://www.cbssports.com/nfl/news/drew-allar-will-howard-2027-nfl-draft-steelers-complicated-qb-future/",
-      "source": "CBS Sports",
-      "published": "2026-12-17T12:08:11+00:00"
-    },
-    {
-      "headline": "How NCAA Volleyball Rules Limit Fan Chants and Match Noise",
-      "summary": "NCAA regulations for the 2026–2027 volleyball season establish tight boundaries on fan noise, outlawing artificial noisemakers like whistles, air horns, and thundersticks. Host schools are legally on the hook for unruly spectators, risking point deductions if crowds get out of hand. For chants to fit match pacing, spectators must time calls around the strict eight-second serving clock and the naturally fast tempo of three-hit rallies.",
-      "category": "Sports",
-      "relevance": 8,
-      "url": "https://volleyballmag.com/volleyball-chants/?utm_source=rss&utm_medium=rss&utm_campaign=volleyball-chants",
-      "source": "Volleyball Mag",
-      "published": "2026-12-17T13:30:00+00:00"
-    },
-    {
-      "headline": "BBC and ITV Carve Up Broadcast Slate for 2027 Women's World Cup",
-      "summary": "British networks BBC and ITV finalized their coverage plan for the 2027 Women's World Cup in Brazil, splitting all tournament broadcasts across their platforms. The BBC secured England's group matches against Colombia and Denmark, five round-of-16 matches, and three quarter-finals, including any potential quarter-final run by the Lionesses. ITV will air England's opener against Morocco on June 25, alongside the host nation's tournament-opening duel against New Zealand.",
-      "category": "World",
-      "relevance": 8,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Football",
-      "published": "2026-12-17T13:00:10.466Z"
-    },
-    {
-      "headline": "Apple Limits Siri AI Processing Just as Feature Set Expands",
-      "summary": "Apple is imposing artificial caps on Siri's artificial intelligence capabilities despite pushing users harder to integrate the assistant into daily workflows. The restrictions highlight lingering hardware and server-side compute bottlenecks as consumers test deeper voice-driven device controls. Power users face friction between Apple's aggressive marketing promises and actual performance limits on device.",
-      "category": "Tech/AI",
-      "relevance": 8,
-      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "source": "NewsAPI:Anthropic Claude",
-      "published": "2026-12-16T13:00:01Z"
-    },
-    {
       "headline": "What the 2000s Manufacturing 'China Shock' Teaches About AI Job Losses",
       "summary": "Federal policymakers are looking back at the severe industrial displacement of the early 2000s, where workers like North Carolina furniture maker Bill Curtis permanently lost livelihoods to foreign competition, as a warning sign for artificial intelligence. Displaced manufacturing workers frequently slid down the economic ladder into lower-wage service roles, revealing massive flaws in government retraining programs. Economists warn that white-collar workers could suffer similar structural shocks from generative AI without targeted safety nets.",
       "category": "World",
       "relevance": 8,
       "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
       "source": "NPR News",
-      "published": "2026-12-17T05:00:00-05:00"
+      "published": "2026-12-17T10:00:00+00:00"
     },
     {
-      "headline": "Hornets Warned Against Parting With Moussa Diabate Amid Strong Metrics",
-      "summary": "The Charlotte Hornets risk repeating past roster missteps if they move young big man Moussa Diabate ahead of the NBA trade deadline. Advanced impact metrics rate Diabate as a top-35 player across the league this season due to his interior presence and defensive efficiency. Moving him would disrupt head coach Charles Lee's frontcourt rotation just as the team struggles to maintain defensive grit and late-game leads.",
+      "headline": "Gordon Trade to Clippers Dominates NBA Analysis Roundups",
+      "summary": "Basketball Intelligence's latest curation focuses heavily on the ripple effects of Denver sending Aaron Gordon to the Los Angeles Clippers to retool their bench. The digest also highlights Sam Quinn's breakdown of NBA rebuild candidates and Bryan Toporek's look at the looming 2029 collective bargaining landscape. Draft prospect rankings and rookie class report cards round out the day's league-wide strategic reporting.",
       "category": "NBA",
       "relevance": 8,
-      "url": "https://gamedaycarolina.com/hornets-risk-repeating-mistake-if-they-trade-moussa-diabate/",
-      "source": "NewsAPI:NBA trade",
-      "published": "2026-12-16T09:10:45-04:00"
+      "url": "https://www.basketballintelligence.net/p/basketball-intelligence-for-121726",
+      "source": "Basketball Intelligence",
+      "published": "2026-12-17T18:27:26+00:00"
     },
     {
-      "headline": "Scaling Document Inference on DigitalOcean's Developer Cloud",
-      "summary": "DigitalOcean highlighted technical guidance and architecture patterns for running high-volume batch inference across one million documents. The material outlines limits, cost trade-offs, and deployment strategies using the provider's GPU and Kubernetes infrastructure. It forms part of the platform's developer outreach targeting builders scaling AI-native applications.",
+      "headline": "Superconductivity Reaches Freezing Mark in New Breakthrough",
+      "summary": "Researchers have discovered a new material capable of superconducting at a record-setting zero degrees Celsius. The milestone represents a major leap forward in the quest for higher-temperature superconductors, moving the threshold significantly closer to everyday ambient conditions. If validated under practical pressures, the development could drastically simplify the infrastructure needed for high-efficiency electrical and computing systems.",
       "category": "Tech/AI",
       "relevance": 8,
-      "url": "https://www.digitalocean.com/community/tutorials/batch-inference-million-documents-overnight",
-      "source": "NewsAPI:Anthropic Claude",
-      "published": "2026-08-10T14:53:00.000Z"
+      "url": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+      "source": "Hacker News",
+      "published": "2026-12-17T17:45:38+00:00"
     },
     {
-      "headline": "Why the Warriors Paused Anthony Davis Talks During LeBron Pursuit",
-      "summary": "Golden State insider Tim Kawakami detailed the front-office hesitation surrounding a potential Anthony Davis trade while the franchise pursued LeBron James. The hesitation reflects the complexities of balancing the Warriors' long-term assets against aggressive win-now moves. The revelations shed light on the internal trade calculus that steered the team's blockbuster roster targets.",
+      "headline": "Israel's New Coalition Sparks Outcry with 3,000 West Bank Homes",
+      "summary": "Israel's newly formed government under Prime Minister Gadi Eisenkot has approved plans for more than 3,000 settler residences across the occupied West Bank. The move grants initial clearance for 2,090 units and final authorization for 938, alongside regularizing three recent outposts near Jenin. Israeli peace groups and Palestinian officials swiftly condemned the decision, arguing it undermines diplomatic repair efforts and dashes hopes for a two-state solution.",
+      "category": "World",
+      "relevance": 8,
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-17T13:27:38.519Z"
+    },
+    {
+      "headline": "The Gospel Coalition Previews 2026's Top Christian Music",
+      "summary": "The Gospel Coalition has rolled out its selections for the best Christian music of 2026. While site navigation issues obscured the specific playlist, the feature sits alongside the publication's ongoing essays on theology and culture.",
+      "category": "Faith",
+      "relevance": 8,
+      "url": "https://www.thegospelcoalition.org/article/best-christian-music-2026/",
+      "source": "The Gospel Coalition",
+      "published": "2026-12-15T05:03:00+00:00"
+    },
+    {
+      "headline": "AI Agents Wipe Out Custom Inference Advantages in Record Time",
+      "summary": "The economic shelf life of custom AI inference optimization is collapsing as autonomous agents take over the work of manual kernel engineers. In one recent case, an agent spent a few hundred dollars in API calls over a single day to match 54 days of hand-tuned code for DeepSeek-V4.1-Flash on Blackwell GPUs. With commoditization shrinking the window to profit from proprietary speedups, engineers are shifting from manual tuning to defining agent search spaces.",
+      "category": "Tech/AI",
+      "relevance": 8,
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "source": "Hacker News",
+      "published": "2026-12-12"
+    },
+    {
+      "headline": "Safari 27.3 Launches With JavaScript Temporal, Vertical Tabs, and AI Features",
+      "summary": "WebKit has rolled out Safari 27.3, packing 87 new features and 435 bug fixes across Apple platforms. Key updates include the JavaScript Temporal API to overhaul date and time handling, vertical tabs, and an Adaptive Dark Mode that modifies light websites. Users also gain Siri AI integrations capable of answering questions about entire web pages and managing tabs and windows.",
+      "category": "Tech/AI",
+      "relevance": 8,
+      "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+      "source": "Hacker News",
+      "published": "2026-12-14T10:00:29-08:00"
+    },
+    {
+      "headline": "Aaron Gordon's Denver Transformation Cemented as NBA Success Story",
+      "summary": "Aaron Gordon's stint with the Denver Nuggets is drawing recognition as one of modern basketball's finest player evolutions. The forward successfully recalibrated his game around superstar center Nikola Jokic, transitioning from a primary scoring option in Orlando into an indispensable championship-caliber role player.",
       "category": "NBA",
       "relevance": 8,
-      "url": "https://www.hitc.com/tim-kawakami-reports-why-warriors-hesitated-over-anthony-davis-trade-amid-lebron-james-pursuit/",
-      "source": "NewsAPI:NBA trade",
-      "published": "2026-12-16T11:40:00Z"
-    },
-    {
-      "headline": "Don Toliver’s ‘NITROUS’ Delivers High-Budget Trap Without Emotional Depth",
-      "summary": "Don Toliver's second album of 2026, NITROUS, leans heavily into star-studded collaborations and meticulously engineered maximalist production. Despite its technical polish and ambitious scale, critics argue the record trades genuine emotional resonance for cold, commercial spectacle.",
-      "category": "Music",
-      "relevance": 7,
-      "url": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
-      "source": "Pitchfork",
-      "published": "2026-12-16T05:02:00+00:00"
+      "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-all-time-great-player-transformations-nikola-jokic/",
+      "source": "CBS Sports",
+      "published": "2026-12-17T17:30:42+00:00"
     },
     {
       "headline": "Volleyball Star Kathryn Plummer's Decorated Career",
@@ -327,24 +336,6 @@
       "published": "2026-12-16T23:46:41+00:00"
     },
     {
-      "headline": "Newcastle United Plans £1 Billion Stadium to Replace St James' Park",
-      "summary": "Newcastle United has announced its preference to build a privately funded stadium with a minimum capacity of 66,000, targeting an opening in the early 2030s. The proposed development at St James' Quarter aims to boost the local economy by over £2 billion while keeping the existing ground operational during construction.",
-      "category": "Sports",
-      "relevance": 7,
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Football",
-      "published": "2026-12-16T13:03:29+00:00"
-    },
-    {
-      "headline": "Hubbard Backs Bryce Young for Massive Extension After 52-Point Outburst",
-      "summary": "Panthers running back Chuba Hubbard declared Bryce Young is poised for a major contract extension following a dominant 52-35 victory over the New Orleans Saints. Young threw for 312 yards and four touchdowns with no turnovers, while Hubbard contributed 174 yards and three scores on the ground. Carolina has won four of its last five contests to secure a two-game lead atop the NFC South at 7-6.",
-      "category": "NFL",
-      "relevance": 7,
-      "url": "https://sports.yahoo.com/nfl/articles/panthers-hubbard-thinks-young-big-122627760.html",
-      "source": "NewsAPI:NFL contract",
-      "published": "2026-12-16T12:26:27Z"
-    },
-    {
       "headline": "Gospel Coalition Critiques 'Dune: Part Three' for Lack of Clear Focus",
       "summary": "A review from The Gospel Coalition argues that while Denis Villeneuve's 'Dune: Part Three' maintains its signature visual grandeur, it falters in thematic direction. The critique suggests the film struggles to decide what core perspectives and conflicts to anchor its expansive narrative around. The analysis explores the sci-fi epic's narrative limits beneath its striking aesthetic exterior.",
       "category": "Faith",
@@ -354,94 +345,76 @@
       "published": "2026-12-17T05:03:00+00:00"
     },
     {
-      "headline": "Raptors Face Critical Home Stand Amid Persistent Shooting Slump",
-      "summary": "Toronto opens a crucial stretch starting against Victor Wembanyama and the league-leading Spurs, with 13 of their next 17 games at Scotiabank Arena. The team has struggled on its own floor, posting a 5-7 home record while ranking near the bottom of the league in three-point shooting efficiency despite generating plentiful open looks. Front-office strategy ahead of the February 11 trade deadline is likely to hinge on how the squad navigates this 30-day run.",
-      "category": "NBA",
+      "headline": "Newcastle United Plans £1 Billion Stadium to Replace St James' Park",
+      "summary": "Newcastle United has announced its preference to build a privately funded stadium with a minimum capacity of 66,000, targeting an opening in the early 2030s. The proposed development at St James' Quarter aims to boost the local economy by over £2 billion while keeping the existing ground operational during construction.",
+      "category": "Sports",
       "relevance": 7,
-      "url": "https://www.raptorshq.com/raptors-schedule/53605/raptors-vs-spurs-can-toronto-protect-home-court-over-next-30-days",
-      "source": "NewsAPI:NBA trade",
-      "published": "2026-12-16T12:49:00+00:00"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Football",
+      "published": "2026-12-16T13:03:29+00:00"
     },
     {
-      "headline": "Critical 'Dirty Wrap' Vulnerability Exposes Linux Kernels Dating to 2018",
-      "summary": "Security researcher Juan Agustin Niccolini disclosed CVE-2026-145930, dubbed 'Dirty Wrap,' a privilege-escalation flaw in the Linux kernel's kTLS module affecting versions from 4.20 up to 7.4-rc6. The bug enables unprivileged users to achieve host root execution by overwriting the page cache via memory handling flaws, even permitting container escapes on certain distributions. Fixes have rolled out across long-term stable branches, with administrators advised to disable kTLS module loading until patched.",
+      "headline": "Ween Marks Archival Resurgence With Live Set 'Boognish Provides'",
+      "summary": "Rhino has released Ween's 'Boognish Provides,' a live compilation capturing seven shows from the band's peak Chocolate & Cheese tour era. The 2xLP streaming edition and expanded box set arrive as the long-running cult duo enjoys renewed critical acclaim, even amid personal hurdles that sidelined their 30th-anniversary plans. Pitchfork notes the archival project frames Aaron Freeman and Mickey Melchiondo as visionary pop-rock savants hitting their stride.",
+      "category": "Music",
+      "relevance": 7,
+      "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/",
+      "source": "Pitchfork",
+      "published": "2026-12-17T05:02:00+00:00"
+    },
+    {
+      "headline": "Mistral Drops Mistral 5 Flash Open-Weight MoE Model",
+      "summary": "Mistral has released Mistral 5 Flash in public preview, an open-weight mixture-of-experts model packing 422 billion total parameters with 24 billion active. Co-developed with Nvidia through the Nemotron Coalition, the model targets agentic workflows and coding tasks. It features a massive 1-million-token context window alongside native support for function calling and structured outputs.",
       "category": "Tech/AI",
       "relevance": 7,
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
       "source": "Hacker News",
-      "published": "2026-12-17T00:04:32+00:00"
+      "published": "2026-12-17T17:56:25+00:00"
     },
     {
-      "headline": "Anthropic's Clark and Elon Musk Predict Massive AI Acceleration in 2027",
-      "summary": "Anthropic cofounder Jack Clark warned that 2027 will bring an unprecedented wave of disruption, predicting that AI advances could feel ten times more intense as models begin assisting in their own development. Elon Musk endorsed the outlook, echoing Clark's projection that science and robotics will experience dramatic upheaval comparable to recent shifts in software engineering. Clark noted that Anthropic has shifted roughly 100 technical personnel entirely to safety and evaluation to prepare for the transition.",
-      "category": "Tech/AI",
-      "relevance": 7,
-      "url": "https://www.businessinsider.com/elon-musk-jack-clark-anthropic-cofounder-ai-2027-2026-12",
-      "source": "NewsAPI:Anthropic Claude",
-      "published": "2026-12-16"
-    },
-    {
-      "headline": "Lutnick Faces Senate Grilling Over Nvidia AI Chip Smuggling into China",
-      "summary": "Commerce Secretary Howard Lutnick will testify under oath before the Senate Banking Committee regarding how export control failures permitted advanced Nvidia AI hardware to reach China. The hearing follows multiple visits to Capitol Hill by Nvidia CEO Jensen Huang as bipartisan scrutiny intensifies over illicit semiconductor supply chains. Lawmakers are set to challenge Lutnick on potential oversight lapses within the Commerce Department amid broader national security concerns.",
+      "headline": "Philippine Senate Ousts and Bans Vice President Sara Duterte Over Unexplained Wealth",
+      "summary": "The Philippine Senate made history Thursday by voting 15-4 to convict and remove Vice President Sara Duterte from office over undeclared assets. The verdict bars the 48-year-old from holding public office, throwing a wrench into her status as the clear frontrunner for the 2028 presidential race. The removal occurred with four allied senators disqualified from voting, leaving President Ferdinand Marcos Jr. to appoint an approved replacement from Congress.",
       "category": "World",
       "relevance": 7,
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-17T11:20:14.236Z"
+    },
+    {
+      "headline": "CBS Sports Classic Sets Stage for High-Profile Blue Blood Clashes",
+      "summary": "The annual CBS Sports Classic is primed for marquee college basketball showdowns as Kansas meets Ohio State and Kentucky squares off against North Carolina. Analysts are spotlighting early season grades, strategic matchup keys, and critical rotation depth ahead of the high-stakes neutral-site double-header.",
+      "category": "Sports",
+      "relevance": 7,
+      "url": "https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/",
+      "source": "CBS Sports",
+      "published": "2026-12-17T18:35:54+00:00"
+    },
+    {
+      "headline": "Lazio Defies Fan Boycotts and Relegation Fears to Lead Serie A",
+      "summary": "Four months after crashing out of the Coppa Italia to a second-division club and facing relentless fan boycotts over owner Claudio Lotito, Lazio sits atop Serie A for Christmas. Under manager Gennaro Gattuso, the squad has stayed undefeated across 15 matches, racking up 12 wins to establish a five-point lead over reigning champions Inter Milan. The unexpected run is drawing comparisons to Leicester City's historic Premier League title march as the club hunts its first Scudetto since 2000.",
+      "category": "Sports",
+      "relevance": 7,
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Football",
+      "published": "2026-12-17T16:29:22.970Z"
+    },
+    {
+      "headline": "U.S. Population Growth Stalls as 17 States Suffer Year-Over-Year Drops",
+      "summary": "New Census Bureau data shows U.S. population growth ground to a near-halt between July 2025 and July 2026, adding roughly 500,000 residents nationwide while 17 states and Washington, D.C. lost population. The widespread geographic decline marks the highest number of contracting states in a single year since 1945. Researchers attribute the sharp slowdown to declining domestic birth rates alongside severe immigration enforcement that saw more foreign residents exit the country than enter.",
+      "category": "World",
+      "relevance": 7,
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
       "source": "NPR News",
-      "published": "2026-12-17T05:00:00-05:00"
+      "published": "2026-12-17T11:34:58-05:00"
     },
     {
-      "headline": "Apple and Micron Expand Memory Partnership",
-      "summary": "Micron Technology is deepening its partnership with Apple to supply American-made memory components. The collaboration focuses on integrating advanced DRAM and NAND flash storage solutions into Apple's hardware lineup.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
-      "source": "Daring Fireball",
-      "published": "2026-12-16T16:40:53+00:00"
-    },
-    {
-      "headline": "Datasette Enrichments Gains Autonomous Agent Integration",
-      "summary": "Simon Willison has updated Datasette Enrichments to support Datasette Agent, enabling automated workflows to configure row-level data transformations like geocoding or regex parsing. The update allows AI agents to directly recommend and execute table-level enhancements across SQLite datasets.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "source": "Simon Willison",
-      "published": "2026-12-16T23:54:15+00:00"
-    },
-    {
-      "headline": "Datasette 1.0a49 Introduces Column Extraction and Permission Debugging",
-      "summary": "The latest alpha release of Datasette brings a powerful new column extraction feature that lets users move table columns into separate tables linked by foreign keys. Version 1.0a49 also adds an API explorer and an improved debugging tool that tracks recent permission checks. The updated permission system specifically targets actions that trigger real data updates or deletions.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "source": "Simon Willison",
-      "published": "2026-12-16T05:30:37+00:00"
-    },
-    {
-      "headline": "Advocacy Group Launches Initiative to Force Phone Bootloader Unlocking",
-      "summary": "A new European campaign called \"Own Your Phone\" is preparing an official European Citizens' Initiative to demand binding legislation against locked device bootloaders. Organizers argue that restricted hardware locks enforce planned obsolescence, generate massive e-waste, and block alternative operating systems. The group states that consumer hardware ownership must include the freedom to install independent software without vendor interference.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://www.ownyourphone.org/",
-      "source": "Hacker News",
-      "published": "2026-12-16T19:58:25+00:00"
-    },
-    {
-      "headline": "Buccaneers Running Back Bucky Irving Hints at NFL Retirement",
-      "summary": "Tampa Bay running back Bucky Irving is signaling an abrupt conclusion to his playing career during his third NFL season. After floating the idea of stepping away just a day earlier, the young tailback now appears ready to finalize his departure from the league. The potential exit leaves the Buccaneers facing an unexpected vacancy in their offensive backfield.",
-      "category": "NFL",
-      "relevance": 6,
-      "url": "https://www.usatoday.com/story/sports/nfl/buccaneers/2026/12/16/bucky-irving-retirement-tampa-bay-buccaneers/93258725007/",
-      "source": "NewsAPI:NFL contract",
-      "published": "2026-12-16T12:25:34Z"
-    },
-    {
-      "headline": "Lene 3000 Blends Eerie Nordic Synths on Debut Album Greatest Swamp Hits",
-      "summary": "Norwegian artist Lene Talgø has released her debut electronic pop album, Greatest Swamp hits, via 10K Projects. Inspired by a childhood playlist compiled near Norway's southwestern coast, the record balances icy synths with sudden, club-ready trance drops. The release channels traditions of experimental northern European electronic music while exploring strikingly mature themes.",
+      "headline": "Yuma Koda Delivers Hypnotic Debut on Amid Kinos",
+      "summary": "Japanese composer Yuma Koda bridges jazz, ambient, and neo-classical music on his debut full-length release. Drawing from his background in crafting film scores and art installations, the Newhere release functions like a transportive, cinematic audio experience.",
       "category": "Music",
-      "relevance": 5,
-      "url": "https://pitchfork.com/reviews/albums/lene-3000-greatest-swamp-hits/",
+      "relevance": 6,
+      "url": "https://pitchfork.com/reviews/albums/yuma-koda-amid-kinos/",
       "source": "Pitchfork",
-      "published": "2026-12-16T05:00:00+00:00"
+      "published": "2026-12-17T05:01:00+00:00"
     },
     {
       "headline": "Simon Willison Highlights Extensive New xkcd Comic on Internet Friends",
@@ -451,6 +424,33 @@
       "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
       "source": "Simon Willison",
       "published": "2026-12-16T22:17:40+00:00"
+    },
+    {
+      "headline": "CBS Sports Drops Week 15 NFL Expert Picks and Exact Scores",
+      "summary": "Analysts have locked in their predictions and best bets for every matchup on the Week 15 NFL slate. The comprehensive breakdown features projected scores to help bettors navigate the upcoming weekend of games.",
+      "category": "NFL",
+      "relevance": 3,
+      "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-picks-bets-today-week-15-2026/",
+      "source": "CBS Sports",
+      "published": "2026-12-17T17:44:07+00:00"
+    },
+    {
+      "headline": "Bucky Irving Sparks Confusion With Retirement Hints on IG Live",
+      "summary": "Tampa Bay Buccaneers running back Bucky Irving raised eyebrows across the league during a recent social media broadcast. The startling declaration has fans and analysts questioning his immediate future in professional football.",
+      "category": "NFL",
+      "relevance": 3,
+      "url": "https://www.cbssports.com/nfl/news/buccaneers-bucky-irving-retirement-news-instagram-live-2026/",
+      "source": "CBS Sports",
+      "published": "2026-12-17T17:38:47+00:00"
+    },
+    {
+      "headline": "Week 15 NFL Preview Unveils Playoff Scenarios and TNF Forecast",
+      "summary": "The latest Pick Six breakdown outlines crucial postseason clinch scenarios heading into the weekend's slate. Analysts also deliver dedicated score predictions for the upcoming Thursday Night Football matchup between the 49ers and Chargers.",
+      "category": "NFL",
+      "relevance": 3,
+      "url": "https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/",
+      "source": "CBS Sports",
+      "published": "2026-12-17T18:38:01+00:00"
     }
   ]
 }
