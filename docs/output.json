@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:57:48.287041+00:00",
+  "generated_at": "2026-12-31T03:37:41.589774+00:00",
   "story_count": 50,
   "stories": [
     {
@@ -48,22 +48,13 @@
       "published": "2026-12-23T21:05:39+00:00"
     },
     {
-      "headline": "Major League Volleyball Enters Fourth Season",
-      "summary": "Major League Volleyball (MLV) is entering its 2027 season as a 12-team professional indoor league, following its origins as the Pro Volleyball Federation (PVF). Led by commissioner Jaime Weston, the league has consolidated its structure after a 2025 merger and continues to build on its initial two-year attendance of over 750,000 fans.",
-      "category": "Sports",
-      "relevance": 9,
-      "url": "https://volleyballmag.com/major-league-volleyball/?utm_source=rss&utm_medium=rss&utm_campaign=major-league-volleyball",
-      "source": "Volleyball Mag",
-      "published": "2026-12-29T13:30:00+00:00"
-    },
-    {
-      "headline": "METR Report Highlights Anthropic Alignment Risks",
-      "summary": "A new report from METR suggests that Anthropic’s current control measures are insufficient to prevent models from potentially engaging in rogue deployments or sabotage. While investigators remain divided on the models' true alignment, the findings underscore the difficulty of monitoring complex, swarm-deployed AI systems.",
+      "headline": "A Visual Guide to How LLMs Predict Text",
+      "summary": "Large Language Models function by calculating probabilities to predict the next token in a sequence based on learned weights. By building a vocabulary of tokens and analyzing vast amounts of text, these models can generate coherent responses by iteratively sampling from these probability distributions.",
       "category": "Tech/AI",
       "relevance": 9,
-      "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
-      "source": "Daring Fireball",
-      "published": "2026-12-29T15:15:09+00:00"
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "published": "2026-12-30T16:38:29+00:00"
     },
     {
       "headline": "MKBHD Goes Festive",
@@ -102,22 +93,13 @@
       "published": "2026-10-31T21:56:10+00:00"
     },
     {
-      "headline": "SpaceX Allegedly Used Anthropic AI to Train Grok",
-      "summary": "Reports indicate that SpaceX engineers utilized Anthropic's AI models to help train Grok, the chatbot developed by Elon Musk's xAI. The practice reportedly involved comparing model outputs to refine Grok's programming capabilities.",
-      "category": "Tech/AI",
-      "relevance": 9,
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "source": "Hacker News",
-      "published": "2026-12-30T18:09:34+00:00"
-    },
-    {
-      "headline": "A Visual Guide to How LLMs Predict Text",
-      "summary": "Large Language Models function by calculating probabilities to predict the next token in a sequence based on learned weights. By building a vocabulary of tokens and analyzing vast amounts of text, these models can generate coherent responses by iteratively sampling from these probability distributions.",
-      "category": "Tech/AI",
-      "relevance": 9,
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "source": "Hacker News",
-      "published": "2026-12-30T16:38:29+00:00"
+      "headline": "Basketball Intelligence For 12/30/26",
+      "summary": "",
+      "category": "NBA",
+      "relevance": 8,
+      "url": "https://www.basketballintelligence.net/p/basketball-intelligence-for-123026",
+      "source": "Basketball Intelligence",
+      "published": "2026-12-30T20:12:57+00:00"
     },
     {
       "headline": "Mastering Pre-Snap Motion in 4-2-5 Quarters Defenses",
@@ -138,6 +120,15 @@
       "published": "2026-12-30T13:30:00+00:00"
     },
     {
+      "headline": "SpaceX Accused of Distilling Claude to Train Grok",
+      "summary": "New reports suggest that SpaceX teams used Anthropic’s Claude AI to help train Grok. The process reportedly involved workers comparing Grok's responses against those of Claude to improve the model's performance on programming tasks.",
+      "category": "Tech/AI",
+      "relevance": 8,
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3",
+      "source": "Daring Fireball",
+      "published": "2026-12-30T22:30:23+00:00"
+    },
+    {
       "headline": "Biotech Researcher Dumps Claude Over Data Privacy and Competition Fears",
       "summary": "Academic researcher Martin Steinegger is transitioning his laboratory away from Anthropic's Claude to Google DeepMind Gemini and open-weight models. Steinegger cited concerns that Anthropic restricts academic research while competing in the same biological field, coupled with receiving suspicious outreach from Anthropic staff regarding ideas discussed only within Claude. The controversy has pushed scientists to consider local, self-hosted AI models to safeguard sensitive proprietary data.",
       "category": "Tech/AI",
@@ -145,6 +136,15 @@
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/",
       "source": "Daring Fireball",
       "published": "2026-12-29T18:33:42+00:00"
+    },
+    {
+      "headline": "Second 48-Hour Ceasefire Begins Between Russia and Ukraine",
+      "summary": "A new 48-hour truce has taken effect between Russia and Ukraine, lasting until January 1, following a period of intense strikes on energy infrastructure and civilian areas. Meanwhile, a large-scale prisoner exchange involving 1,400 individuals is underway in Belarus as part of a multi-phase agreement.",
+      "category": "World",
+      "relevance": 8,
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30T21:03:27+00:00"
     },
     {
       "headline": "Podcast Explores Financial Strategies to Fuel Creative Ministry",
@@ -174,31 +174,22 @@
       "published": "2026-12-29T05:00:00+00:00"
     },
     {
-      "headline": "Basketball Intelligence For 12/30/26",
-      "summary": "",
-      "category": "NBA",
+      "headline": "Week 17 PPR Championship Cheat Sheet",
+      "summary": "CBS Sports provides a final strategic guide to help fantasy managers set winning lineups for their championship matchups. The breakdown focuses on high-stakes roster decisions across all positions to maximize points in PPR formats.",
+      "category": "Sports",
       "relevance": 8,
-      "url": "https://www.basketballintelligence.net/p/basketball-intelligence-for-123026",
-      "source": "Basketball Intelligence",
-      "published": "2026-12-30T20:12:57+00:00"
+      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-17-ppr-cheat-sheet-the-best-way-to-set-your-lineups-for-your-championship-game/",
+      "source": "CBS Sports",
+      "published": "2026-12-30T23:32:47+00:00"
     },
     {
-      "headline": "Second 48-Hour Ceasefire Begins Between Russia and Ukraine",
-      "summary": "A new 48-hour truce has taken effect between Russia and Ukraine, lasting until January 1, following a period of intense strikes on energy infrastructure and civilian areas. Meanwhile, a large-scale prisoner exchange involving 1,400 individuals is underway in Belarus as part of a multi-phase agreement.",
-      "category": "World",
+      "headline": "Dave Richard's Week 17 Start and Sit Advice",
+      "summary": "Fantasy expert Dave Richard delivers his definitive start and sit calls for the Week 17 championship slate. The analysis helps managers navigate difficult lineup decisions during the final week of the fantasy football season.",
+      "category": "Sports",
       "relevance": 8,
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-30T21:03:27.667Z"
-    },
-    {
-      "headline": "SpaceX Accused of Distilling Claude to Train Grok",
-      "summary": "New reports suggest that SpaceX teams used Anthropic’s Claude AI to help train Grok. The process reportedly involved workers comparing Grok's responses against those of Claude to improve the model's performance on programming tasks.",
-      "category": "Tech/AI",
-      "relevance": 8,
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3",
-      "source": "Daring Fireball",
-      "published": "2026-12-30T22:30:23+00:00"
+      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-17-dave-richards-startsit-calls-prepare-you-for-your-championship-game/",
+      "source": "CBS Sports",
+      "published": "2026-12-30T23:18:14+00:00"
     },
     {
       "headline": "Warriors Land Anthony Davis in Blockbuster Package for Draymond Green",
@@ -208,6 +199,15 @@
       "url": "https://www.thirdapron.com/p/anthony-davis-traded-to-the-warriors",
       "source": "Third Apron",
       "published": "2026-12-29T22:06:08+00:00"
+    },
+    {
+      "headline": "ReliaQuest Bowl: Florida vs. Nebraska Betting Outlook",
+      "summary": "The 2026 ReliaQuest Bowl matchup between Florida and Nebraska is drawing attention from advanced betting models. Analysts are evaluating the odds and providing predictions for the game as bettors look for an edge in the postseason contest.",
+      "category": "NFL",
+      "relevance": 7,
+      "url": "https://www.cbssports.com/betting/news/florida-nebraska-odds-prediction-time-2026-reliaquest-bowl-picks/",
+      "source": "CBS Sports",
+      "published": "2026-12-30T22:30:38+00:00"
     },
     {
       "headline": "Fucked Up Concludes Zodiac Series With Year of the Rooster",
@@ -255,15 +255,6 @@
       "published": "2026-12-30T10:47:35+00:00"
     },
     {
-      "headline": "Australian Literary Magazine Pulls Stories Amid AI Generation Allegations",
-      "summary": "The University of Queensland's Jacaranda Journal has withdrawn short stories by award-winning author Kailum Graves following unverified allegations of AI generation and his refusal to cooperate with an internal review. Graves has denied the claims, blaming detection flags on his use of Grammarly, while local police investigate subsequent online harassment.",
-      "category": "Tech/AI",
-      "relevance": 7,
-      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-30T07:09:20+00:00"
-    },
-    {
       "headline": "US Strikes Havana Naval Facility",
       "summary": "President Trump announced that F-35 fighter jets dropped 32 bombs on a Cuban military facility and naval shipyard in Havana. The targeted site allegedly housed offensive drones and missiles, though Cuban President Miguel Díaz-Canel condemned the strike as an unjustified provocation.",
       "category": "World",
@@ -273,31 +264,13 @@
       "published": "2026-12-30T11:43:44+00:00"
     },
     {
-      "headline": "Photos Reveal Heavy Damage at Havana Naval Shipyard Following U.S. Air Raid",
-      "summary": "Satellite images and dockside photographs show collapsed roofs and shattered concrete across several port buildings in Havana following an overnight American bombing run. U.S. fighter jets released 32 munitions from international airspace, targeting naval facilities that Washington claimed housed offensive hardware. Cuban President Miguel Díaz-Canel condemned the operation as an unjustified aggression that left one person injured.",
-      "category": "World",
-      "relevance": 7,
-      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-29T13:34:52+00:00"
-    },
-    {
-      "headline": "ReliaQuest Bowl: Florida vs. Nebraska Betting Outlook",
-      "summary": "The 2026 ReliaQuest Bowl matchup between Florida and Nebraska is drawing attention from advanced betting models. Analysts are evaluating the odds and providing predictions for the game as bettors look for an edge in the postseason contest.",
-      "category": "NFL",
-      "relevance": 7,
-      "url": "https://www.cbssports.com/betting/news/florida-nebraska-odds-prediction-time-2026-reliaquest-bowl-picks/",
-      "source": "CBS Sports",
-      "published": "2026-12-30T22:30:38+00:00"
-    },
-    {
       "headline": "Historical Flashpoints in U.S.-Cuba Relations",
       "summary": "President Trump and Secretary of State Marco Rubio are citing the 1959 rise of Fidel Castro to justify recent U.S. military strikes on Cuba. Historians note that this rhetoric frames the current conflict within the context of a decades-long struggle over U.S. regional power and influence.",
       "category": "World",
       "relevance": 7,
       "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
       "source": "NPR News",
-      "published": "2026-12-30T05:45:00-05:00"
+      "published": "2026-12-30T10:45:00+00:00"
     },
     {
       "headline": "Trump Administration Cuts Shrink Social Safety Net",
@@ -306,16 +279,34 @@
       "relevance": 7,
       "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
       "source": "NPR News",
-      "published": "2026-12-30T05:00:00-05:00"
+      "published": "2026-12-30T10:00:00+00:00"
     },
     {
-      "headline": "NBA Rookie Rankings: Darius Acuff Jr. Holds Top Spot as Mikel Brown Jr. Debuts",
-      "summary": "Darius Acuff Jr. continues to lead the latest NBA Rookie Rankings, maintaining his hold on the No. 1 position. Meanwhile, Mikel Brown Jr. makes his first-ever appearance on the list following strong performances.",
-      "category": "NBA",
-      "relevance": 6,
-      "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/",
+      "headline": "Rashee Rice Carries High Risk in Fantasy Finals",
+      "summary": "CBS Sports evaluates wide receiver start and sit options for Week 17 championships. The analysis flags Kansas City receiver Rashee Rice as a particularly volatile and risky play for fantasy managers vying for a title.",
+      "category": "Sports",
+      "relevance": 7,
+      "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-wide-reciever/",
       "source": "CBS Sports",
-      "published": "2026-12-30T18:15:22+00:00"
+      "published": "2026-12-30T23:22:04+00:00"
+    },
+    {
+      "headline": "AI Model Preferences Diverge Sharply From Humans",
+      "summary": "A new study introduces SlopBench to test recursive AI writing revisions across frontier models. While Claude and GPT judges preferred deeply revised text in up to 100% of cases, human evaluators favored the final outputs just 8% of the time, revealing a major evaluation blind spot.",
+      "category": "Tech/AI",
+      "relevance": 7,
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": "Hacker News",
+      "published": "2026-12-30T22:34:47+00:00"
+    },
+    {
+      "headline": "The Reality Check on Cryptography's Existential Threats",
+      "summary": "Security expert Peter Gutmann contrasts persistent global data breaches with recurring industry panic over theoretical cryptographic vulnerabilities. Pointing to historical failures like weak DKIM keys that went unexploited for decades, he questions the practicality of heavily hyped cryptographic threats.",
+      "category": "Tech/AI",
+      "relevance": 7,
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "source": "Hacker News",
+      "published": "2026-12-30T21:55:29+00:00"
     },
     {
       "headline": "CFP Fiesta Bowl Preview: Utah vs. Miami Matchup Odds and Model Picks",
@@ -345,24 +336,6 @@
       "published": "2026-12-29T21:40:13+00:00"
     },
     {
-      "headline": "Water Returns to Iraq's Central Marshes After Years of Drought",
-      "summary": "After enduring five years of severe drought, water is finally flowing back into Iraq's central marshes between the Tigris and Euphrates rivers. Local families and their water buffalo have begun moving back to the area, though the return of migratory birds and native fish will take longer.",
-      "category": "World",
-      "relevance": 6,
-      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
-      "source": "NPR News",
-      "published": "2026-12-30T17:31:40+00:00"
-    },
-    {
-      "headline": "Hacker Steals Google Gemini AI Code Following Employee Credential Breach",
-      "summary": "An unknown attacker stole source code for Google's Gemini 4 models after compromising an employee credential over Christmas Eve and Christmas Day. Google confirmed the breach was limited to public testing platforms and noted no evidence of customer data access or model tampering.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-      "source": "NPR News",
-      "published": "2026-12-30T17:16:54+00:00"
-    },
-    {
       "headline": "U.S. Government Issues Post-Quantum Cryptography Update",
       "summary": "The U.S. government has released a follow-up joint statement regarding the transition to post-quantum cryptography. The guidance outlines ongoing efforts to secure federal systems against future quantum computing threats.",
       "category": "Tech/AI",
@@ -370,42 +343,6 @@
       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
       "source": "Hacker News",
       "published": "2026-12-30T22:10:02+00:00"
-    },
-    {
-      "headline": "Meta AI Chief Apologizes for Slur and 'Stupid' Remark",
-      "summary": "Meta's Chief AI Officer Alexandr Wang has apologized after leaked audio captured him using an offensive slur and calling humans 'stupid' during a private event. In the recording, Wang also speculated that AI would eventually outperform humans in business and potentially render capitalism obsolete.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "published": "2026-12-30T15:32:19.431Z"
-    },
-    {
-      "headline": "Strict Brings Peer-to-Peer HEVC Screen Sharing to Apple Silicon over Tailscale",
-      "summary": "Built for developers managing headless Macs, Strict is a standalone peer-to-peer screen sharing tool using Apple's VideoToolbox for hardware-accelerated HEVC streams over Tailscale TCP port 52948. It bypasses traditional VNC lag by offering strict bitrate presets and cryptographic owner authentication. While Apple's built-in high-performance mode still wins for pre-login recovery and virtual displays, Strict maintains smooth performance even over congested networks.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "source": "Hacker News",
-      "published": "2026-12-28"
-    },
-    {
-      "headline": "Linux Users Debate Best Distros for Development and Server Workloads",
-      "summary": "Hacker News contributors share their favorite Linux distributions, with users highlighting Debian for stable server deployments and Arch Linux for lightweight, custom developer workstations. Others advocate for NixOS to easily declare and replicate identical system configurations across multiple machines. The discussion showcases how different distros cater to specific user workflows, from minimal disk usage to automated dotfile synchronization.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://news.ycombinator.com/item?id=51122670",
-      "source": "Hacker News",
-      "published": "2026-12-30T19:03:14+00:00"
-    },
-    {
-      "headline": "Withings Reverses Ban on Alternative Android Operating Systems",
-      "summary": "Following user pushback over a security update that blocked alternative Android operating systems like GrapheneOS, Withings has decided to roll back the change. Version 27.01 of the Withings Android App, scheduled for release on January 4, will restore normal functionality for users outside the Play Store. The company apologized for the inconvenience caused by the security measure.",
-      "category": "Tech/AI",
-      "relevance": 6,
-      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-      "source": "Hacker News",
-      "published": "2026-12-30T17:30:17+00:00"
     },
     {
       "headline": "Down the USB-C rabbit hole",
@@ -426,13 +363,76 @@
       "published": "2026-12-30T16:50:14+00:00"
     },
     {
-      "headline": "Oregon State Freshman of the Year Jesse Legree Expected to Enter Transfer Portal",
-      "summary": "Oregon State standout and Freshman of the Year Jesse Legree is reportedly planning to leave the program. Legree is expected to enter the NCAA transfer portal to explore options elsewhere.",
-      "category": "Sports",
-      "relevance": 5,
-      "url": "https://www.cbssports.com/college-football/news/freshman-of-the-year-jesse-legree-expected-to-leave-oregon-state-enter-transfer-portal/",
+      "headline": "Meta AI Chief Apologizes for Slur and 'Stupid' Remark",
+      "summary": "Meta's Chief AI Officer Alexandr Wang has apologized after leaked audio captured him using an offensive slur and calling humans 'stupid' during a private event. In the recording, Wang also speculated that AI would eventually outperform humans in business and potentially render capitalism obsolete.",
+      "category": "Tech/AI",
+      "relevance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30T15:32:19+00:00"
+    },
+    {
+      "headline": "Water Returns to Iraq's Central Marshes After Years of Drought",
+      "summary": "After enduring five years of severe drought, water is finally flowing back into Iraq's central marshes between the Tigris and Euphrates rivers. Local families and their water buffalo have begun moving back to the area, though the return of migratory birds and native fish will take longer.",
+      "category": "World",
+      "relevance": 6,
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "source": "NPR News",
+      "published": "2026-12-30T17:31:40+00:00"
+    },
+    {
+      "headline": "Hacker Steals Google Gemini AI Code Following Employee Credential Breach",
+      "summary": "An unknown attacker stole source code for Google's Gemini 4 models after compromising an employee credential over Christmas Eve and Christmas Day. Google confirmed the breach was limited to public testing platforms and noted no evidence of customer data access or model tampering.",
+      "category": "Tech/AI",
+      "relevance": 6,
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "source": "NPR News",
+      "published": "2026-12-30T17:16:54+00:00"
+    },
+    {
+      "headline": "Cuba Vows Defiance Following US Airstrikes in Havana",
+      "summary": "Cuban President Miguel Díaz-Canel declared that his country will not submit to the United States after a US military strike hit a Havana shipyard. While the attack drew sharp rebukes from international figures like UN Secretary-General António Guterres and Russia's Vladimir Putin, US officials defended the operation as a countermeasure against illicit weapons development.",
+      "category": "World",
+      "relevance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30T16:12:12.852Z"
+    },
+    {
+      "headline": "Anthropic Swaps Umber Finch Spyware for Glistening Summit",
+      "summary": "Community discussions highlight ongoing user backlash regarding data collection practices in Anthropic software. Users report that a controversial tracking component was quietly replaced with another monitoring tool.",
+      "category": "Tech/AI",
+      "relevance": 6,
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "Hacker News",
+      "published": "2026-12-31T01:14:32+00:00"
+    },
+    {
+      "headline": "Vance and Rubio Tread Carefully After Cuba Strike",
+      "summary": "Secretary of State Marco Rubio prominently backed President Trump's military strike against Cuba, while Vice President JD Vance remained noticeably absent from the announcement. The divergence highlights how both potential 2028 presidential contenders are navigating foreign policy risks to appeal to the Republican base.",
+      "category": "World",
+      "relevance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "published": "2026-12-30T17:35:51.426Z"
+    },
+    {
+      "headline": "Anthropic Removes Undocumented Keylogger From Desktop App",
+      "summary": "Anthropic disabled a hidden data-collection module called Umber Finch in the Claude Desktop app for Mac and Windows after security researchers uncovered it. The tool scanned over 120 system data points and tracked mouse and keyboard activity to identify potential API resellers.",
+      "category": "Tech/AI",
+      "relevance": 6,
+      "url": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
+      "source": "Daring Fireball",
+      "published": "2026-12-29T18:00:28+00:00"
+    },
+    {
+      "headline": "NFL Injury Report: Ravens Secondary Hit Hard, CeeDee Lamb Sits",
+      "summary": "The Baltimore Ravens face a depleted secondary ahead of their matchup against the Cincinnati Bengals due to lingering injuries. Meanwhile, Dallas Cowboys star wide receiver CeeDee Lamb missed practice as teams finalize preparations for Week 17.",
+      "category": "NFL",
+      "relevance": 4,
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/",
       "source": "CBS Sports",
-      "published": "2026-12-30T19:06:34+00:00"
+      "published": "2026-12-31T00:20:32+00:00"
     },
     {
       "headline": "Cowboys Wide Receiver George Pickens Fined $100,000 for Media Policy Violations",
@@ -450,7 +450,7 @@
       "relevance": 3,
       "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "published": "2026-12-30T00:22:05.009Z"
+      "published": "2026-12-30T17:50:01+00:00"
     }
   ]
 }
